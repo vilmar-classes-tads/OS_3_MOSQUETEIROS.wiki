@@ -1,0 +1,1 @@
+## Contêm os casos de teste das Issues finalizadas.
