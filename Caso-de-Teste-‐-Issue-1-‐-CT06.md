@@ -1,4 +1,4 @@
-### CT-03 – Tentativa de cadastro de edital com início da submissão posterior ao fim
+### CT-06 – Tentativa de cadastro de edital com início da submissão posterior ao fim
 
 **Pré-condições:**
 
