@@ -1,0 +1,1 @@
+Esta seção documenta os casos de teste da funcionalidade de cadastro de servidores, verificando os campos obrigatórios e opcionais e suas validações. Também contempla testes de unicidade de CPF e e-mail, segurança da senha e atribuição de perfis. O objetivo é garantir o correto funcionamento do cadastro e a integridade dos dados.
