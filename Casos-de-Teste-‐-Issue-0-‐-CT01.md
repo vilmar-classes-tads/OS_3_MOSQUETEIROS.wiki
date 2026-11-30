@@ -8,13 +8,13 @@
 
 **Dados:**
 
-- Nome: Vilmar Nepomuceno
+- Nome: Jonathan Silva
 - CPF: 111.111.111-11
-- E-mail: vilmar@gmail.com
-- Senha: 1234@Vsn
+- E-mail: jonatar@gmail.com
+- Senha: 1234@ffr
 - Campus: Recife
 - Área de Formação: Ciência da Computação
-- Titulação: Doutorado
+- Titulação: Mestrado
 
 | Passo | Ação/Passos | Resultado Esperado |
 | ----- | ----------- | ------------------ |
