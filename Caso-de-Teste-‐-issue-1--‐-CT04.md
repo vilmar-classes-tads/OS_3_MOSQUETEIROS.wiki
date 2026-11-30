@@ -1,4 +1,4 @@
-### CT-01 – Cadastro de edital com dados válidos
+### CT-04 – Cadastro de edital com dados válidos
 
 **Pré-condições:**
 
