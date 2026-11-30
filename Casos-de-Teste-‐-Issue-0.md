@@ -2,3 +2,4 @@
 ### - `Links`:
 - [CT-01](https://github.com/vilmar-classes-tads/OS_3_MOSQUETEIROS/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT01)
 - [CT-02](https://github.com/vilmar-classes-tads/OS_3_MOSQUETEIROS/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT02)
+- [CT-03](https://github.com/vilmar-classes-tads/OS_3_MOSQUETEIROS/wiki/Caso-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT03)
