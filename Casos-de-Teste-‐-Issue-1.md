@@ -1,0 +1,1 @@
+> Esta seção documenta os casos de teste da funcionalidade de gerenciamento de editais pelo administrador, contemplando cadastro, edição e listagem. São verificadas as validações dos campos e das datas de submissão e avaliação, garantindo a consistência das informações cadastradas.
