@@ -1,4 +1,4 @@
-### CT-10 – Tentativa de cadastro de servidor com CPF já cadastrado
+### CT-03 – Tentativa de cadastro de servidor com CPF já cadastrado
 
 **Pré-condições:**
 
