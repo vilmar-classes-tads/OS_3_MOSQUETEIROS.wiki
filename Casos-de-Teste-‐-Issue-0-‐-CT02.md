@@ -11,7 +11,7 @@
 - Nome: Fábio Assis
 - CPF: (não informado)
 - E-mail: fabio@gmail.com
-- Senha: 1234@Vsn
+- Senha: Nautico12
 - Campus: Recife
 - Área de Formação: Ciência da Computação
 - Titulação: Doutorado
