@@ -10,11 +10,11 @@
 
 **Dados:**
 
-- Nome: Vilmar Nepomuceno
-- CPF: 111.111.111-11
-- E-mail: vilmar.gmail.com
-- E-mail (variação 2): vilmar@
-- Senha: 1234@Vsn
+- Nome: José pernambuco
+- CPF: 423.712.864-43
+- E-mail: jose.gmail.com
+- E-mail (variação 2): pernambuco@
+- Senha: 1234@Jpe
 - Campus: Recife
 - Área de Formação: Ciência da Computação
 - Titulação: Doutorado
