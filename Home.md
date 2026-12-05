@@ -1,10 +1,10 @@
-# 📚 OS 3 Mosqueteiros – Wiki
+# `Os 3 Mosqueteiros`
 
-Bem-vindo(a) à wiki do projeto! Aqui ficam documentados os **casos de teste** de cada Issue, com a numeração dos CTs sequencial ao longo do projeto.
+- Aqui ficam documentados nossos casos de teste do Repositório`Os 3 Mosqueteiros`.
 
 ---
 
-## 📊 Resumo
+## Resumo
 
 | Issue | Tema | Casos de Teste | Qtd. |
 | :---: | ---- | :------------: | :--: |
