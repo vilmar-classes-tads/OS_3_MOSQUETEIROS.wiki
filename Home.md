@@ -17,8 +17,9 @@ Bem-vindo(a) à wiki do projeto! Aqui ficam documentados os **casos de teste** d
 ## 🧪 Casos de Teste
 
 <details open>
-<summary><b>👤 Issue 0 – Cadastro de Usuários</b> (CT-01 a CT-20)</summary>
-
+<summary>
+<b>👤 Issue 0 – Cadastro de Usuários</b> (CT-01 a CT-20)
+</summary>
 <br>
 
 | ID | Título |
@@ -47,8 +48,9 @@ Bem-vindo(a) à wiki do projeto! Aqui ficam documentados os **casos de teste** d
 </details>
 
 <details open>
-<summary><b>📄 Issue 1 – Gerenciamento de Editais</b> (CT-21 a CT-37)</summary>
-
+<summary>
+<b>📄 Issue 1 – Gerenciamento de Editais</b> 
+(CT-21 a CT-37)</summary>
 <br>
 
 | ID | Título |
@@ -72,7 +74,3 @@ Bem-vindo(a) à wiki do projeto! Aqui ficam documentados os **casos de teste** d
 | [CT-37](Caso-de-Teste-‐-Issue-1-‐-CT37) | Cadastro de editais com números distintos |
 
 </details>
-
----
-
-<sub>💡 Use a barra lateral para navegar direto até qualquer caso de teste.</sub>
