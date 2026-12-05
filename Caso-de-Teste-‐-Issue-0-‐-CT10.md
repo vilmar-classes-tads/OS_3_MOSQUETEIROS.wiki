@@ -6,7 +6,7 @@
 
 - O sistema deve estar acessível.
 - O usuário está na tela de cadastro de servidores.
-- Existir servidor cadastrado com o CPF 111.111.111-11 e o e-mail vilmar@gmail.com.
+- Existir servidor cadastrado com o CPF 222.222.222-23 e o e-mail maria@gmail.com.
 
 **Dados:**
 
