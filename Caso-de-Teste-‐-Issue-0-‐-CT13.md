@@ -22,4 +22,4 @@
 | Passo | Ação/Passos | Resultado Esperado |
 | ----- | ----------- | ------------------ |
 | 1 | Usuário realiza o cadastro com os dados válidos. | O cadastro é realizado com sucesso. |
-| 2 | Consultar o registro do servidor no banco de dados. | O campo senha contém um hash e não o texto original "1234@Vsn". |
+| 2 | Consultar o registro do servidor no banco de dados. | O campo senha contém um hash e não o texto original "156@Iou". |
