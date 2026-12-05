@@ -1,6 +1,6 @@
-# `Os 3 Mosqueteiros`
+# Os 3 Mosqueteiros
 
-- Aqui ficam documentados nossos casos de teste do Repositório`Os 3 Mosqueteiros`.
+- Aqui ficam documentados nossos casos de teste do Repositório `Os 3 Mosqueteiros`.
 
 ---
 
@@ -16,10 +16,10 @@
 
 ## 🧪 Casos de Teste
 
+### Issue 0 – Cadastro de Usuários
+
 <details open>
-<summary>
-<b>👤 Issue 0 – Cadastro de Usuários</b> (CT-01 a CT-20)
-</summary>
+<summary><b>Ver casos de teste (CT-01 a CT-20)</b></summary>
 <br>
 
 | ID | Título |
@@ -47,10 +47,10 @@
 
 </details>
 
+### Issue 1 – Gerenciamento de Editais
+
 <details open>
-<summary>
-<b>📄 Issue 1 – Gerenciamento de Editais</b> 
-(CT-21 a CT-37)</summary>
+<summary><b>Ver casos de teste (CT-21 a CT-37)</b></summary>
 <br>
 
 | ID | Título |
